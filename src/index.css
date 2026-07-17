@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: 255 255 255;
+  --color-box: 255 255 255;
+  --color-box-border: 229 231 235;
+  --color-box-sd: 226 232 240 / 0.5;
+  --color-heading-1: 23 34 84;
+  --color-heading-2: 31 41 55;
+  --color-heading-3: 55 65 81;
+}
+
+html.dark {
+  --color-bg: 3 7 18;
+  --color-box: 17 24 39;
+  --color-box-border: 243 244 246 / 0.1;
+  --color-box-sd: transparent;
+  --color-heading-1: 255 255 255;
+  --color-heading-2: 243 244 246;
+  --color-heading-3: 209 213 219;
+}
+
+@layer utilities {
+  .bg-body {
+    background-color: rgb(var(--color-bg));
+  }
+  .bg-box-bg {
+    background-color: rgb(var(--color-box));
+  }
+  .text-heading-1 {
+    color: rgb(var(--color-heading-1));
+  }
+  .text-heading-2 {
+    color: rgb(var(--color-heading-2));
+  }
+  .text-heading-3 {
+    color: rgb(var(--color-heading-3));
+  }
+  .border-box-border {
+    border-color: rgb(var(--color-box-border));
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Raleway", sans-serif;
+}
